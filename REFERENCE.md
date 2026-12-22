@@ -1,0 +1,7 @@
+# Bêta 01 — référence fonctionnelle
+## Validé
+Application personnelle iPhone, web statique autonome, GitHub Pages. Accueil sans titre, fond noir, trois boutons verticaux Harmonie (violet), Métronome (rouge), Accordeur (jaune), nuances naturelles. Harmonie : accès tableau en haut, deux notes en grand au centre, quatre choix en bas en 2×2. Une réponse correcte, trois erronées. Degré d'abord ; uniquement après bonne réponse, quatre qualités nouvelles dans la même zone. Après qualité correcte, nouvelle question automatique, en boucle. Sans bruitage, aucune fin de session ni score, aucune publicité. Noir/rose/bleu/jaune/rouge/vert/blanc/marron pour les degrés 1–8.
+## Décisions techniques de bêta à valider
+Pool de 353 intervalles ascendants, dièses/bémols simples, degrés 1–8, qualités courantes ou augmentées/diminuées (unisson et octave justes uniquement). Cycle mélangé, sans répétition avant épuisement. Réponse erronée : bouton atténué, nouvelle tentative. Correction finale 650 ms puis enchaînement automatique. Octaves numérotées seulement lorsque les noms sont identiques, pour lever l'ambiguïté. Toutes les valeurs en tons décimaux. Tableau théorique provisoire en attendant la photographie de Guillaume. Navigation par retour accueil. PWA proposée, sans backend.
+## Reporté
+Métronome, accordeur, pictogrammes spécifiques, tableau définitif, éventuelles fonctions de suivi pédagogique. Les deux boutons sont accessibles mais indiquent explicitement leur indisponibilité.

@@ -1,0 +1,1 @@
+{"name":"harmonie","version":"0.1.0-beta.1","private":true,"scripts":{"test":"node test-theory.cjs && node test-flow.cjs","test:browser":"node test-browser.cjs"},"devDependencies":{"playwright":"^1.51.0"}}

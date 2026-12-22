@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#090a09"><meta name="apple-mobile-web-app-capable" content="yes"><title>Harmonie</title><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"></head>
+<body><main id="app">
+<section id="home" class="screen home" aria-label="Accueil">
+<button class="home-button violet" data-open="harmony">Harmonie</button>
+<button class="home-button red" data-open="metro">Métronome</button>
+<button class="home-button yellow" data-open="tuner">Accordeur</button>
+</section>
+<section id="harmony" class="screen harmony" hidden>
+<header class="topbar"><button class="back" data-open="home" aria-label="Retour à l’accueil">⌂</button><button id="open-table" class="table-link">Tableau des intervalles</button></header>
+<div class="question"><div class="phase" id="phase">Quel intervalle ?</div><div class="notes" id="notes" aria-live="polite"></div><div id="status" class="status" aria-live="polite"></div></div>
+<div class="answers" id="answers" aria-label="Propositions"></div>
+</section>
+<section id="table" class="screen table-screen" hidden>
+<header class="topbar"><button class="back" data-open="harmony" aria-label="Retour au quiz">‹</button><h1>Intervalles</h1></header>
+<p class="table-sub">Distances en tons · tableau provisoire</p>
+<div id="interval-table"></div>
+<button class="violet bottom-return" data-open="harmony">Retour au quiz</button>
+</section>
+<section id="pending" class="screen pending" hidden><header class="topbar"><button class="back" data-open="home" aria-label="Retour à l’accueil">⌂</button><h1 id="pending-title"></h1></header><p>Module prévu pour une prochaine version.</p><button class="violet bottom-return" data-open="home">Retour à l’accueil</button></section>
+</main><script src="theory.js"></script><script src="app.js"></script></body></html>
