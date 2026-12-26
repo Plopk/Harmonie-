@@ -4,5 +4,5 @@
 - [ ] Tests navigateurs Chromium et WebKit via GitHub Actions ; test PWA hors ligne et installation iOS sur appareil.
 - [ ] Établir stable/main et dev ; sauvegarder les versions par tag.
 - [ ] Métronome.
-- [ ] Accordeur chromatique micro, tests réels guitare.
+- [x] Accordeur retiré de l'accueil (décision de Guillaume, 26/12/2026).
 - [ ] Pictogrammes accordeur, éventuels raffinements artistiques après validation.
